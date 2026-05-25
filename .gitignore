@@ -1,0 +1,25 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+
+# Compiled binaries
+*.exe
+*.out
+*.o
+
+# VS Code temp files
+tempCodeRunnerFile.*
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

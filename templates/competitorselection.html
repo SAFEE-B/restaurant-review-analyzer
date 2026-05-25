@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Competitor Analysis - Select Restaurants</title>
+</head>
+<body>
+    <h1>Competitor Analysis</h1>
+    <form action="/competitor_analysis" method="POST">
+        <label for="restaurant_url">Current Restaurant URL:</label><br>
+        <input type="text" id="restaurant_url" name="restaurant_url" required><br><br>
+
+        <label for="competitor_url">Competitor Restaurant URL:</label><br>
+        <input type="text" id="competitor_url" name="competitor_url" required><br><br>
+
+        <button type="submit">Analyze Ratings</button>
+    </form>
+</body>
+</html>

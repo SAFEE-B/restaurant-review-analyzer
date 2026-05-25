@@ -1,0 +1,57 @@
+minHeap
+
+Node:
+char 
+distrances
+
+
+based on distrances
+
+
+pop utilizes heapify dwn
+
+push utilizes heappify up
+
+
+
+
+
+
+
+
+array for:
+visited
+parents
+distrances
+
+visited all false
+parents all=-1
+
+dsitances all= infinity
+
+
+start distance=0
+
+queue push start with 0 distance
+
+while queue not empty
+x=queue . pop
+
+if the node is already visited, continue
+else
+ take the nodes attatched to it 
+ check if the dist of x plus weight is less than dist of node char
+ if yes
+ change the dist of node
+ and push to queue 
+ parent of this index is next index
+ current to current next
+
+
+
+
+
+
+
+
+
